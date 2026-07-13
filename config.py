@@ -12,9 +12,9 @@ APP_VERSION = "1.0.0"
 # ---------------------------------------------------------------------------
 import os
 
-WATSONX_API_KEY = os.getenv("WATSONX_API_KEY", "YOUR_WATSONX_API_KEY")
+WATSONX_API_KEY = os.getenv("ApiKey")
 WATSONX_URL = os.getenv("WATSONX_URL", "https://au-syd.ml.cloud.ibm.com")
-WATSONX_PROJECT_ID = os.getenv("WATSONX_PROJECT_ID", "YOUR_PROJECT_ID")
+WATSONX_PROJECT_ID = os.getenv("WATSONX_PROJECT")
 MODEL_ID = os.getenv("WATSONX_MODEL_ID", "llama-3-3-70b-instruct")
 
 # ---------------------------------------------------------------------------

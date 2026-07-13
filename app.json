@@ -1,0 +1,8 @@
+{
+  "name": "AI Interview Trainer Agent",
+  "description": "An AI-powered interview preparation platform built using Streamlit and IBM watsonx.ai.",
+  "version": "1.0.0",
+  "runtime": "python",
+  "entrypoint": "app.py",
+  "author": "Ayush Raj Kushwaha"
+}

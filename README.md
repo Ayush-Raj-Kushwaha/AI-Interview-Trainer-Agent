@@ -180,13 +180,19 @@ Results Dashboard
 # 📸 Screenshots
 
 - Home Page
+![alt text](image.png),![alt text](image-1.png)
 - Resume Upload
+![alt text](image-2.png),![alt text](image-3.png)
 - Resume Summary
 - Configure Interview
+![alt text](image-4.png),![alt text](image-5.png)
 - Interview Session
+![alt text](image-6.png),![alt text](image-7.png)
 - AI Evaluation
+![alt text](image-8.png)
 - Results Dashboard
-
+![alt text](image-9.png),![alt text](image-10.png),![alt text](image-11.png)
+![alt text](image-12.png),![alt text](image-13.png)
 ---
 
 # 🎯 Key Features
